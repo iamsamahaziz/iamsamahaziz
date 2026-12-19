@@ -86,7 +86,7 @@ Implementation of machine learning algorithms using object-oriented programming 
 
 - 🌍 Multilingual: I can code in 6+ programming languages and speak 4 human languages!
 - 📖 Always learning something new in tech
-- 🎮 Interested in gamification and productivity tools
+- 🤖 Passionate about machine learning, AI, and building data-driven tools
 - ☕ Powered by coffee and curiosity
 
 ---
