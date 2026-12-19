@@ -2,11 +2,11 @@
 
 ## 🚀 About Me
 
-I'm a **Computer Engineering student** at FST Mohammedia, Morocco, passionate about **software development**, **artificial intelligence**, and **data structures**. I love building efficient applications and exploring new technologies.
+I'm an **Engineering student (Cycle Ingénieur) in Data Science & Software Engineering** at FST Mohammedia, Morocco, passionate about **software development**, **data science**, **artificial intelligence**, and **data structures**. I love building efficient applications and exploring new technologies.
 
-- 🎓 Currently pursuing a Bachelor's in Computer Engineering (2023-2026)
-- 💻 Focused on **algorithms**, **data structures**, and **full-stack development**
-- 🌱 Learning **AI/ML**, **web development**, and **mobile app development**
+- 🎓 Currently pursuing an Engineering Degree in Data Science & Software Engineering (2026-2029), after a Bachelor's in Software Engineering (2023-2026)
+- 💻 Focused on **algorithms**, **data structures**, **data science**, and **full-stack development**
+- 🌱 Learning **AI/ML**, **data analysis**, **web development**, and **mobile app development**
 - 🔭 Working on a comprehensive data structures analysis application
 - 🌍 Fluent in **Arabic**, **French (C1)**, **English (C1)**, and **Spanish (A2/B1)**
 
@@ -40,7 +40,7 @@ I'm a **Computer Engineering student** at FST Mohammedia, Morocco, passionate ab
 🔥 **Active Contributor** | 💻 **Multiple Projects** | 🌱 **Continuous Learner**
 
 - 🚀 Building educational applications and productivity tools
-- 📚 Exploring AI/ML, web development, and data structures
+- 📚 Exploring AI/ML, data science, web development, and data structures
 - 💡 Contributing to open-source learning projects
 - 🎯 Focused on clean code and best practices
 
@@ -63,9 +63,9 @@ Implementation of machine learning algorithms using object-oriented programming 
 ## 💼 What I'm Currently Working On
 
 - 🔨 Building a **time management and productivity mobile app** with PHP/MySQL
-- 📚 Deepening my knowledge in **AI/ML** and **frontend frameworks** (Angular, React)
+- 📚 Deepening my knowledge in **AI/ML**, **data science**, and **frontend frameworks** (Angular, React)
 - 🌐 Exploring **web development** and **REST APIs**
-- 🎯 Preparing for **internship opportunities** in software development
+- 🎯 Preparing for **internship opportunities** in software development and data science
 
 ## 📫 How to Reach Me
 
@@ -76,6 +76,7 @@ Implementation of machine learning algorithms using object-oriented programming 
 ## 🎯 Interests
 
 - 🤖 **Artificial Intelligence** & Machine Learning
+- 📈 **Data Science** & Data Analysis
 - 🔐 **Cybersecurity** & Ethical Hacking
 - 🌐 **Web Development** & Full-Stack Applications
 - 📊 **Data Structures** & Algorithm Optimization
